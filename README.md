@@ -94,7 +94,7 @@ Out of these 6 steps, **3 use AI** (understanding text, evaluating, summarizing)
 
 ```bash
 # Clone the project
-git clone https://github.com/Sampath-2211/Automated-Resume-Screening.git
+git clone https://github.com/MohammadAdnan1232/Automated-Resume-Screening
 cd Automated-Resume-Screening
 
 # Create a virtual environment
